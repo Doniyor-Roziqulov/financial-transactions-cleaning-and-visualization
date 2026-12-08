@@ -21,7 +21,7 @@ A Python project that uses **Pandas** to clean financial transaction data and **
 
 ## Dashboard Preview
 
-![Matplotlib dashboard showing transaction statuses, monthly sales, and the top 10 products](.images/sales_charts.png)
+![Matplotlib dashboard showing transaction statuses, monthly sales, and the top 10 products](./images/sales_charts.png)
 
 | Chart | What it shows |
 | --- | --- |
